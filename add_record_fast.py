@@ -2,10 +2,10 @@ import re
 import subprocess
 import sys
 
-NAME = ""
-TYPE = ""
-USER = ""
-LINK = ""
+NAME = "Azurite (Sillow)"
+TYPE = "extreme"
+USER = "ShinyDragons"
+LINK = "https://www.youtube.com/watch?v=fEnqJEHuo_g"
 
 def strip_url_keys(url: str) -> str:
     return re.sub(r"([?&])(?:list|index|pp|si|is)=[^&]+", "", url)
